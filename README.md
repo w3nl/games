@@ -4,8 +4,8 @@ An overview of the public games by Pieter Wigboldus, with a link to play each ga
 
 | Game | Play | Code |
 |---|---|---|
-| TripScouts | https://tripscouts.online/ | [w3nl/tripscouts](https://github.com/w3nl/tripscouts) |
 | Timmy | https://w3nl.github.io/timmy/ | [w3nl/timmy](https://github.com/w3nl/timmy) |
+| TripScouts | https://tripscouts.online/ | [w3nl/tripscouts](https://github.com/w3nl/tripscouts) |
 | Het Geheim van de Albertsmaheert | https://albertsmaheert.nl/escaperoom/ | [w3nl/albertsmaheert](https://github.com/w3nl/albertsmaheert) |
 | Villa Villekulla: Locked In with Mr Nilsson | https://kakelbont.online/ | [w3nl/pippi](https://github.com/w3nl/pippi) |
 | Sinterklaas: Het Grote Pakjesavontuur | https://5december.online/ | [w3nl/sinterklaas](https://github.com/w3nl/sinterklaas) |
