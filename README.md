@@ -38,3 +38,5 @@ Private games are not listed here.
 ## Publishing
 
 Settings → Pages → Build and deployment: **Deploy from a branch**, branch `main`, folder `/ (root)`. The page is then at https://w3nl.github.io/games/.
+
+`index.html` loads `style.css?v=N` and `viewer.js?v=N`. Raise that number whenever you change one of them, so a browser that already has the new page never keeps an old stylesheet or script from its cache (GitHub Pages lets browsers keep files for 10 minutes).
