@@ -41,7 +41,7 @@ h1 { margin: 4px 0 10px; font: 700 clamp(40px, 8vw, 64px)/1 Fredoka, sans-serif;
 
 .shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 480px), 1fr)); gap: 18px; padding-bottom: 24px; }
 .game {
-  display: grid; grid-template-columns: 72px minmax(0, 1fr); grid-template-areas: "icon body" "links links";
+  display: grid; grid-template-columns: 72px minmax(0, 1fr); grid-template-areas: "icon body" "shots shots" "links links";
   gap: 14px 16px; padding: 20px; border-radius: 20px;
   background: var(--card); border: 1px solid var(--line); border-top: 5px solid var(--accent, var(--gold));
   box-shadow: var(--shadow);
@@ -66,6 +66,38 @@ h1 { margin: 4px 0 10px; font: 700 clamp(40px, 8vw, 64px)/1 Fredoka, sans-serif;
 .code:hover { border-color: var(--gold); }
 .links a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
+/* A row of screenshots in each card: swipe or scroll sideways; a click opens the viewer. */
+.shots {
+  grid-area: shots; display: flex; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory;
+  margin: 0 -4px; padding: 4px 4px 8px; scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+}
+.shot { flex: 0 0 auto; width: 168px; scroll-snap-align: start; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: var(--bg); line-height: 0; }
+.shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; transition: transform .2s; }
+.shot:hover img { transform: scale(1.04); }
+.shot:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+/* The viewer: one screenshot large, over a dark backdrop. */
+#viewer {
+  width: min(1280px, 100vw - 32px); max-width: none; max-height: 100dvh; padding: 0; border: 0; border-radius: 16px;
+  background: #0b111c; color: #f2f5fb; overflow: visible;
+}
+#viewer::backdrop { background: rgba(4, 8, 14, .86); }
+#viewer figure { margin: 0; }
+#viewer img { display: block; width: 100%; height: auto; max-height: calc(100dvh - 110px); object-fit: contain; border-radius: 16px 16px 0 0; background: #000; }
+#viewer figcaption { display: flex; justify-content: space-between; gap: 12px; padding: 10px 16px 12px; font-weight: 600; }
+#viewerCount { color: #a9b6cc; white-space: nowrap; }
+#viewer button {
+  position: absolute; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, .25); background: rgba(11, 17, 28, .8); color: #fff; font: 600 28px/1 Fredoka, sans-serif;
+}
+#viewer button:hover { border-color: var(--gold); }
+#viewer button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+#viewer .close { top: -18px; right: -18px; font-size: 20px; }
+#viewer .nav { top: calc(50% - 44px); }
+#viewer .prev { left: 10px; }
+#viewer .next { right: 10px; }
+#viewer.single .nav { display: none; }
+
 .foot { padding: 12px 0 40px; text-align: center; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 520px) {
@@ -73,4 +105,8 @@ h1 { margin: 4px 0 10px; font: 700 clamp(40px, 8vw, 64px)/1 Fredoka, sans-serif;
   .game { grid-template-columns: 56px minmax(0, 1fr); padding: 16px; }
   .icon { width: 56px; height: 56px; border-radius: 14px; }
   .links > a { flex: 1; }
+  .shot { width: 136px; }
+  #viewer { width: 100vw; border-radius: 0; }
+  #viewer img { border-radius: 0; }
+  #viewer .close { top: 8px; right: 8px; }
 }
