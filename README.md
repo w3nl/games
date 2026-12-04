@@ -2,7 +2,7 @@
 
 An overview of the public games by Pieter Wigboldus, with a link to play each game and a link to its code. One static page for GitHub Pages: plain HTML and CSS, no build.
 
-Each card has a row of screenshots. Click one to see it large, then use the arrow keys, the buttons or a swipe to see the next. The pictures are in `shots/<game>/`: `N.webp` is 1280×800 and `N-s.webp` (480×300) is the small version in the card. The viewer is `viewer.js`; without JavaScript, a screenshot link opens the picture itself. The screenshots come from the games' own store assets (Timmy, TripScouts, Albertsmaheert) or were taken from the game in a browser (the others).
+Each card has a **Screenshots** button. It opens a dialog (the browser's own `<dialog>`, in `viewer.js`) with that game's screenshots: one large, with small ones below to pick from, and previous and next by button, arrow key or swipe. The pictures are in `shots/<game>/`: `N.webp` is 1280×800 and `N-s.webp` (480×300) is the small version; the card lists them in a hidden `.shots` block, and without JavaScript the button opens the first picture. The screenshots come from the games' own store assets (Timmy, TripScouts, Albertsmaheert) or were taken from the game in a browser (the others).
 
 | Game | Play | Code |
 |---|---|---|
