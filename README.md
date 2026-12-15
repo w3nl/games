@@ -18,7 +18,7 @@ All seven are web apps (installable, playable offline). TripScouts is also a Lin
 
 A short promo video of Timmy is [on YouTube](https://www.youtube.com/watch?v=A3Ps9a6_drY). Timmy is also a Linux app (in the [Snap Store](https://snapcraft.io/timmy-game): `sudo snap install timmy-game`), an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.w3nl.timmy) and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chromewebstore.google.com/detail/timmy/geiodhfefnpakphpbbllpiiplmffkfpp). It can also be played on [itch.io](https://w3news.itch.io/timmy).
 
-Het Geheim van de Albertsmaheert is also an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.albertsmaheert.escaperoom), a Linux app in the [Snap Store](https://snapcraft.io/albertsmaheert) (`sudo snap install albertsmaheert`) and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chromewebstore.google.com/detail/het-geheim-van-de-alberts/menijigcnfkinaebpnbciflmhehijjnp).
+A short promo video of Het Geheim van de Albertsmaheert is [on YouTube](https://www.youtube.com/watch?v=qKLTVBIQ2ek). It is also an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.albertsmaheert.escaperoom), a Linux app in the [Snap Store](https://snapcraft.io/albertsmaheert) (`sudo snap install albertsmaheert`) and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chromewebstore.google.com/detail/het-geheim-van-de-alberts/menijigcnfkinaebpnbciflmhehijjnp).
 
 Private games are not listed here.
 
