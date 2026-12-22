@@ -1,6 +1,6 @@
 # Pieter Wigboldus Games
 
-An overview of the public games by Pieter Wigboldus, with a link to play each game and a link to its code. One static page for GitHub Pages: plain HTML and CSS, no build.
+An overview of the public games by Pieter Wigboldus, with a link to play each game and, if it is public, a link to its code. One static page for GitHub Pages: plain HTML and CSS, no build.
 
 Each card has a **Screenshots** button. It opens a dialog (the browser's own `<dialog>`, in `viewer.js`) with that game's screenshots: one large, with small ones below to pick from, and previous and next by button, arrow key or swipe. The pictures are in `shots/<game>/`: `N.webp` is 1280×800 and `N-s.webp` (480×300) is the small version; the card lists them in a hidden `.shots` block, and without JavaScript the button opens the first picture. The screenshots come from the games' own store assets (Timmy, TripScouts, Albertsmaheert, Svenska Rallyt) or were taken from the game in a browser (the others).
 
@@ -10,12 +10,13 @@ Each card has a **Screenshots** button. It opens a dialog (the browser's own `<d
 | TripScouts | https://tripscouts.online/ | [w3nl/tripscouts](https://github.com/w3nl/tripscouts) |
 | Svenska Rallyt | https://w3nl.github.io/svenska-rallyt/ | [w3nl/svenska-rallyt](https://github.com/w3nl/svenska-rallyt) |
 | Het Geheim van de Albertsmaheert | https://albertsmaheert.nl/escaperoom/ | [w3nl/albertsmaheert](https://github.com/w3nl/albertsmaheert) |
+| Tiny Chicken | https://w3nl.github.io/tiny-chicken/ | not public |
 | Villa Villekulla: Locked In with Mr Nilsson | https://kakelbont.online/ | [w3nl/pippi](https://github.com/w3nl/pippi) |
 | Sinterklaas: Het Grote Pakjesavontuur | https://5december.online/ | [w3nl/sinterklaas](https://github.com/w3nl/sinterklaas) |
 | Hello, IT: The Basement Lockdown | https://w3nl.github.io/it/ | [w3nl/it](https://github.com/w3nl/it) |
 | TunnelVue | https://tunnelvue.nl/ | [w3nl/tunnelvue](https://github.com/w3nl/tunnelvue) |
 
-All eight are web apps (installable, playable offline). TripScouts is also a Linux app (in the [Snap Store](https://snapcraft.io/tripscouts): `sudo snap install tripscouts`), an Android app, now in testing on Google Play: join the test [on the web](https://play.google.com/apps/testing/nl.w3nl.cabinweek) or [on Android](https://play.google.com/store/apps/details?id=nl.w3nl.cabinweek), and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chrome.google.com/webstore/detail/pcpdooenjphohflgmclkpachhfonjokc).
+All nine are web apps (installable, playable offline). TripScouts is also a Linux app (in the [Snap Store](https://snapcraft.io/tripscouts): `sudo snap install tripscouts`), an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.w3nl.cabinweek) and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chrome.google.com/webstore/detail/pcpdooenjphohflgmclkpachhfonjokc).
 
 A short promo video of Timmy is [on YouTube](https://www.youtube.com/watch?v=A3Ps9a6_drY). Timmy is also a Linux app (in the [Snap Store](https://snapcraft.io/timmy-game): `sudo snap install timmy-game`), an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.w3nl.timmy) and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chromewebstore.google.com/detail/timmy/geiodhfefnpakphpbbllpiiplmffkfpp). It can also be played on [itch.io](https://w3news.itch.io/timmy).
 
