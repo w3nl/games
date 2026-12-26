@@ -2,7 +2,7 @@
 
 An overview of the public games by Pieter Wigboldus, with a link to play each game and, if it is public, a link to its code. One static page for GitHub Pages: plain HTML and CSS, no build.
 
-Each card has a **Screenshots** button. It opens a dialog (the browser's own `<dialog>`, in `viewer.js`) with that game's screenshots: one large, with small ones below to pick from, and previous and next by button, arrow key or swipe. The pictures are in `shots/<game>/`: `N.webp` is 1280×800 and `N-s.webp` (480×300) is the small version; the card lists them in a hidden `.shots` block, and without JavaScript the button opens the first picture. The screenshots come from the games' own store assets (Timmy, TripScouts, Albertsmaheert, Svenska Rallyt) or were taken from the game in a browser (the others).
+Each card has a **Screenshots** button. It opens a dialog (the browser's own `<dialog>`, in `viewer.js`) with that game's screenshots: one large, with small ones below to pick from, and previous and next by button, arrow key or swipe. The pictures are in `shots/<game>/`: `N.webp` is 1280×800 (Svenska Rallyt: 1280×720) and `N-s.webp` (480×300) is the small version; the card lists them in a hidden `.shots` block, and without JavaScript the button opens the first picture. The screenshots come from the games' own store assets (Timmy, TripScouts, Albertsmaheert, Svenska Rallyt) or were taken from the game in a browser (the others).
 
 | Game | Play | Code |
 |---|---|---|
@@ -22,7 +22,7 @@ A short promo video of Timmy is [on YouTube](https://www.youtube.com/watch?v=A3P
 
 A short promo video of Het Geheim van de Albertsmaheert is [on YouTube](https://www.youtube.com/watch?v=qKLTVBIQ2ek). It is also an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.albertsmaheert.escaperoom), a Linux app in the [Snap Store](https://snapcraft.io/albertsmaheert) (`sudo snap install albertsmaheert`) and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chromewebstore.google.com/detail/het-geheim-van-de-alberts/menijigcnfkinaebpnbciflmhehijjnp).
 
-A short promo video of Svenska Rallyt is [on YouTube](https://www.youtube.com/watch?v=x9NNJMtpyig). It is also an Android app, now in testing on Google Play: join the test [on the web](https://play.google.com/apps/testing/nl.w3nl.svenskarallyt) or [on Android](https://play.google.com/store/apps/details?id=nl.w3nl.svenskarallyt).
+A short promo video of Svenska Rallyt is [on YouTube](https://www.youtube.com/watch?v=fJFR1GlGtSc). It is also an Android app, now in testing on Google Play: join the test [on the web](https://play.google.com/apps/testing/nl.w3nl.svenskarallyt) or [on Android](https://play.google.com/store/apps/details?id=nl.w3nl.svenskarallyt).
 
 Private games are not listed here.
 
