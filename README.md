@@ -32,6 +32,7 @@ Private games are not listed here.
 - `style.css`: the styles, with a dark and a light theme (it follows the device).
 - `icons/`: the app icon of each game, copied from its repository.
 - `.nojekyll`: GitHub Pages serves the files as they are.
+- `docs/funding.md` and `docs/funding/`: the texts and pictures for the support pages on [GitHub Sponsors](https://github.com/sponsors/w3nl) and [Patreon](https://www.patreon.com/w3news), for all the games and the open-source packages; `docs/funding/make.py` makes the pictures from `shots/`.
 
 ## Adding a game
 
