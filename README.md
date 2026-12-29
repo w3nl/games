@@ -22,7 +22,7 @@ A short promo video of Timmy is [on YouTube](https://www.youtube.com/watch?v=A3P
 
 A short promo video of Het Geheim van de Albertsmaheert is [on YouTube](https://www.youtube.com/watch?v=qKLTVBIQ2ek). It is also an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.albertsmaheert.escaperoom), a Linux app in the [Snap Store](https://snapcraft.io/albertsmaheert) (`sudo snap install albertsmaheert`) and a Chrome app (for Chrome on a computer or a Chromebook) in the [Chrome Web Store](https://chromewebstore.google.com/detail/het-geheim-van-de-alberts/menijigcnfkinaebpnbciflmhehijjnp).
 
-Svenska Rallyt has [a page of its own](https://rallyt.online/) ([w3nl/svenska-rallyt-promo](https://github.com/w3nl/svenska-rallyt-promo)) with its tracks, cars, films and downloads, which its card links to. A short promo video of Svenska Rallyt is [on YouTube](https://www.youtube.com/watch?v=fJFR1GlGtSc). It is also an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.w3nl.svenskarallyt).
+Svenska Rallyt has [a page of its own](https://rallyt.online/) ([w3nl/svenska-rallyt-promo](https://github.com/w3nl/svenska-rallyt-promo)) with its tracks, cars, films and downloads, which its card links to. A short promo video of Svenska Rallyt is [on YouTube](https://www.youtube.com/watch?v=fJFR1GlGtSc). It is also an Android app on [Google Play](https://play.google.com/store/apps/details?id=nl.w3nl.svenskarallyt) and a Linux app in the [Snap Store](https://snapcraft.io/svenska-rallyt) (`sudo snap install svenska-rallyt`).
 
 Private games are not listed here.
 
