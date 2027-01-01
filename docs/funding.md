@@ -47,7 +47,7 @@ that other developers build on. No ads, nothing to pay inside, and the code is o
 All on **[w3nl.github.io/games](https://w3nl.github.io/games/)**, on a computer, phone or tablet,
 and several also as an Android, Linux or Chrome app.
 
-- **[Svenska Rallyt](https://w3nl.github.io/svenska-rallyt/)**: a 3D rally through Sweden, from
+- **[Svenska Rallyt](https://rallyt.online/)**: a 3D rally through Sweden, from
   summer lakes to the northern lights. Race alone, or live with friends, browser to browser.
 - **[Timmy](https://w3nl.github.io/timmy/)**: a platform game. An ash storm has put out the lighthouse;
   find coloured keys, open locks and explore from a mossy forest to the Volcano Isles.
@@ -133,7 +133,7 @@ Start with `sponsor-banner.jpg` as a picture, then:
 
 > Hi, I'm Pieter, a developer from the Netherlands. In my own time I make free games you play straight in the browser, and open-source JavaScript packages that other developers build on. No ads, nothing to pay inside, and the code is open.
 >
-> **The games** are on w3nl.github.io/games, for the whole family: **Svenska Rallyt**, a 3D rally through Sweden that you can race live with friends; **Timmy**, a platform game full of keys, locks and secret places; **Het Geheim van de Albertsmaheert**, an escape room on a farm; **TripScouts**, scouting holiday trips all over Europe; **Tiny Chicken** for the little ones; and more escape rooms full of puzzles. On a computer, phone or tablet, and several also as an Android, Linux or Chrome app.
+> **The games** are on w3nl.github.io/games, for the whole family: **Svenska Rallyt** (rallyt.online), a 3D rally through Sweden that you can race live with friends; **Timmy**, a platform game full of keys, locks and secret places; **Het Geheim van de Albertsmaheert**, an escape room on a farm; **TripScouts**, scouting holiday trips all over Europe; **Tiny Chicken** for the little ones; and more escape rooms full of puzzles. On a computer, phone or tablet, and several also as an Android, Linux or Chrome app.
 >
 > **The packages** are on npm: more than 60, downloaded tens of thousands of times a month, such as the @trojs building blocks for Node.js APIs (an OpenAPI server, validator, errors, enums) and the @hckrnews converters (PowerPoint and PDF to images). All MIT.
 >
@@ -143,7 +143,7 @@ Start with `sponsor-banner.jpg` as a picture, then:
 
 ### Links
 
-GitHub (`https://github.com/w3nl`), the games (`https://w3nl.github.io/games/`), npm (`https://www.npmjs.com/~w3news`), YouTube, and X/Twitter if you still use it.
+GitHub (`https://github.com/w3nl`), the games (`https://w3nl.github.io/games/`), Svenska Rallyt (`https://rallyt.online/`), npm (`https://www.npmjs.com/~w3news`), YouTube, and X/Twitter if you still use it.
 
 ### Tiers
 
