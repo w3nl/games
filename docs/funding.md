@@ -1,6 +1,6 @@
 # Support pages: GitHub Sponsors and Patreon
 
-Texts and pictures for [github.com/sponsors/w3nl](https://github.com/sponsors/w3nl) and [patreon.com/w3news](https://www.patreon.com/w3news). The games link to both (in Svenska Rallyt: `FUND_URLS` in `js/settings.js` and `.github/FUNDING.yml`), and the pages are for everything Pieter makes: the games on [w3nl.github.io/games](https://w3nl.github.io/games/) (Timmy, TripScouts, Svenska Rallyt, Tiny Chicken, the escape rooms and more) and the open-source JavaScript packages ([@trojs](https://github.com/trojs), [@hckrnews](https://github.com/hckrnews), [ppt-png](https://github.com/w3nl/ppt-png) …). Both pages are filled in by hand in their own editors; this file is what to paste.
+Texts and pictures for [github.com/sponsors/w3nl](https://github.com/sponsors/w3nl) and [patreon.com/w3news](https://www.patreon.com/w3news). The games link to both (in Svenska Rallyt: `FUND_URLS` in `js/settings.js`; the *Sponsor* button on this repository and Svenska Rallyt: `.github/FUNDING.yml`), and the pages are for everything Pieter makes: the games on [w3nl.github.io/games](https://w3nl.github.io/games/) (Svenska Rallyt, Timmy, Het Geheim van de Albertsmaheert, TripScouts, Tiny Chicken and more) and the open-source JavaScript packages ([@trojs](https://github.com/trojs), [@hckrnews](https://github.com/hckrnews), [ppt-png](https://github.com/w3nl/ppt-png) …). Both pages are filled in by hand in their own editors; this file is what to paste.
 
 **The promise behind both pages:** the games stay free for everyone, without ads, and nothing in them is ever locked behind money; the packages stay MIT. Supporters get thanks, a look behind the scenes and a voice in what comes next, never a better car or an extra level. Only promise what you are glad to keep doing every month.
 
@@ -47,15 +47,16 @@ that other developers build on. No ads, nothing to pay inside, and the code is o
 All on **[w3nl.github.io/games](https://w3nl.github.io/games/)**, on a computer, phone or tablet,
 and several also as an Android, Linux or Chrome app.
 
-- **[Timmy](https://w3nl.github.io/timmy/)**: a platform game. An ash storm has put out the lighthouse;
-  find coloured keys, open locks and explore from a mossy forest to the Volcano Isles.
-- **[TripScouts](https://tripscouts.online/)**: two families can't agree where to go on holiday,
-  so you scout trips all over Europe: walk, jump, swim and crack code locks.
 - **[Svenska Rallyt](https://w3nl.github.io/svenska-rallyt/)**: a 3D rally through Sweden, from
   summer lakes to the northern lights. Race alone, or live with friends, browser to browser.
+- **[Timmy](https://w3nl.github.io/timmy/)**: a platform game. An ash storm has put out the lighthouse;
+  find coloured keys, open locks and explore from a mossy forest to the Volcano Isles.
+- **[Het Geheim van de Albertsmaheert](https://albertsmaheert.nl/escaperoom/)**: an escape room on a farm:
+  look for the treasure of farmhand Harm, from the horse stable and the hayloft to the farm-life museum.
+- **[TripScouts](https://tripscouts.online/)**: two families can't agree where to go on holiday,
+  so you scout trips all over Europe: walk, jump, swim and crack code locks.
 - **[Tiny Chicken](https://w3nl.github.io/tiny-chicken/)**: a pink and silly platform game for the little ones.
-- **Escape rooms** full of puzzles, such as
-  [Het Geheim van de Albertsmaheert](https://albertsmaheert.nl/escaperoom/).
+- And more on the games page, such as more escape rooms full of puzzles.
 
 ### 📦 Open-source packages
 
@@ -132,7 +133,7 @@ Start with `sponsor-banner.jpg` as a picture, then:
 
 > Hi, I'm Pieter, a developer from the Netherlands. In my own time I make free games you play straight in the browser, and open-source JavaScript packages that other developers build on. No ads, nothing to pay inside, and the code is open.
 >
-> **The games** are on w3nl.github.io/games, for the whole family: **Timmy**, a platform game full of keys, locks and secret places; **TripScouts**, scouting holiday trips all over Europe; **Svenska Rallyt**, a 3D rally through Sweden that you can race live with friends; **Tiny Chicken** for the little ones; and escape rooms full of puzzles. On a computer, phone or tablet, and several also as an Android, Linux or Chrome app.
+> **The games** are on w3nl.github.io/games, for the whole family: **Svenska Rallyt**, a 3D rally through Sweden that you can race live with friends; **Timmy**, a platform game full of keys, locks and secret places; **Het Geheim van de Albertsmaheert**, an escape room on a farm; **TripScouts**, scouting holiday trips all over Europe; **Tiny Chicken** for the little ones; and more escape rooms full of puzzles. On a computer, phone or tablet, and several also as an Android, Linux or Chrome app.
 >
 > **The packages** are on npm: more than 60, downloaded tens of thousands of times a month, such as the @trojs building blocks for Node.js APIs (an OpenAPI server, validator, errors, enums) and the @hckrnews converters (PowerPoint and PDF to images). All MIT.
 >
@@ -168,7 +169,7 @@ Patreon also has a free tier (*Join for free*): leave it on, it lets people foll
 
 > Hi! This is where I share what I make in my own time: free games you play in the browser, and open-source JavaScript packages.
 >
-> Help Timmy light the lighthouse again, scout holiday trips across Europe in TripScouts, drift through Sweden's forests and snow in Svenska Rallyt, or find the lost chicks with Tiny Chicken. All free, without ads, on a computer, phone or tablet: https://w3nl.github.io/games/
+> Drift through Sweden's forests and snow in Svenska Rallyt, help Timmy light the lighthouse again, find farmhand Harm's treasure in Het Geheim van de Albertsmaheert, scout holiday trips across Europe in TripScouts, or find the lost chicks with Tiny Chicken. All free, without ads, on a computer, phone or tablet: https://w3nl.github.io/games/
 >
 > For developers there are more than 60 packages on npm, such as the @trojs building blocks for Node.js APIs: https://www.npmjs.com/~w3news
 >

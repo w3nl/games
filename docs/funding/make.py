@@ -94,19 +94,19 @@ def strips(W, H, names, gap=6):
 #    at the bottom in the middle, so nothing important goes there).
 def patreon_cover():
     W, H = 1600, 400
-    im = strips(W, H, ["timmy", "tripscouts", "rallyt", "albertsmaheert", "chicken"])
+    im = strips(W, H, ["rallyt", "timmy", "albertsmaheert", "tripscouts", "chicken"])
     im = shade(im, (0, H - 140, W, H), 0, 170, horizontal=False)
     save(im, "patreon-cover.jpg")
 
 
 # 2. A wide banner for the GitHub Sponsors introduction and the Patreon about text, 1280 x 480:
-#    the text on the left, four games in a grid on the right.
+#    the text on the left, the first four games in a grid on the right.
 def banner():
     W, H, gap = 1280, 480, 6
     im = Image.new("RGB", (W, H), NAVY)
     gx, gw = 560, W - 560
     cw, ch = (gw - gap) // 2, (H - gap) // 2
-    for i, name in enumerate(["timmy", "rallyt", "tripscouts", "chicken"]):
+    for i, name in enumerate(["rallyt", "timmy", "albertsmaheert", "tripscouts"]):
         pic, fx, fy = GAMES[name]()
         im.paste(cover(pic, cw, ch, fx, fy), (gx + (i % 2) * (cw + gap), (i // 2) * (ch + gap)))
     im = shade(im, (gx - 1, 0, gx + 160, H), 255, 0)
@@ -175,7 +175,7 @@ def square():
     im = Image.new("RGB", (S, S), NAVY)
     top = 330
     cw, ch = (S - gap) // 2, (S - top - gap) // 2
-    for i, name in enumerate(["timmy", "rallyt", "tripscouts", "chicken"]):
+    for i, name in enumerate(["rallyt", "timmy", "albertsmaheert", "tripscouts"]):
         pic, fx, fy = GAMES[name]()
         im.paste(cover(pic, cw, ch, fx, fy), ((i % 2) * (cw + gap), top + (i // 2) * (ch + gap)))
     d = ImageDraw.Draw(im)
