@@ -208,10 +208,9 @@ Here you find trailers, gameplay and behind the scenes. I also make open-source 
 ### Links
 
 - Free games: https://w3nl.github.io/games/
-- Svenska Rallyt: https://rallyt.online/
+- GitHub: https://github.com/w3nl
 - GitHub Sponsors: https://github.com/sponsors/w3nl
 - Patreon: https://www.patreon.com/w3news
-- GitHub: https://github.com/w3nl
 - npm: https://www.npmjs.com/~w3news
 
 ## Keeping the promises
