@@ -181,6 +181,39 @@ After that, a short post with a screenshot for every release with something new 
 
 ---
 
+## YouTube (@w3news)
+
+Banner: `funding/youtube-banner.jpg` (2560×1440, all text inside the 1546×423 safe zone).
+Channel trailer for people who haven't subscribed:
+[Göteborg vs Trollhättan: two neighbours, one rally through Sweden](https://www.youtube.com/watch?v=q6yxE9onCv8).
+
+### Description
+
+```
+Free games for the whole family, made in my own time by Pieter Wigboldus, a developer from the Netherlands. No ads, nothing to pay inside, and the code is open.
+
+🎮 Svenska Rallyt: a 3D rally through Sweden, from summer lakes to the northern lights. Race alone or live with friends.
+🎮 Timmy: a platform game. Find coloured keys, open locks and light the lighthouse again.
+🎮 Het Geheim van de Albertsmaheert: an escape room on a farm. Find the treasure of farmhand Harm.
+🎮 TripScouts: scout holiday trips all over Europe. Walk, jump, swim and crack code locks.
+🐣 Tiny Chicken: a pink and silly platform game for the little ones.
+
+Play them all on a computer, phone or tablet: https://w3nl.github.io/games/
+
+Here you find trailers, gameplay and behind the scenes. I also make open-source JavaScript packages (@trojs, @hckrnews).
+
+💛 Like what I make? Support it on GitHub Sponsors or Patreon, see the links.
+```
+
+### Links
+
+- Free games: https://w3nl.github.io/games/
+- Svenska Rallyt: https://rallyt.online/
+- GitHub Sponsors: https://github.com/sponsors/w3nl
+- Patreon: https://www.patreon.com/w3news
+- GitHub: https://github.com/w3nl
+- npm: https://www.npmjs.com/~w3news
+
 ## Keeping the promises
 
 The benefits are chosen to cost little time:

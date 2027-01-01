@@ -185,7 +185,39 @@ def square():
     save(im, "square.jpg")
 
 
+# 5. YouTube channel banner, 2560 x 1440: the games as strips (seen in full on a TV), and the text in
+#    the middle 1546 x 423, the only part that every device shows.
+def youtube_banner():
+    W, H, k = 2560, 1440, 1.25
+    im = strips(W, H, ["rallyt", "timmy", "albertsmaheert", "tripscouts", "chicken"], gap=10)
+    sw, sh = 1546, 423
+    sy = (H - sh) // 2
+    im = shade(im, (0, sy - 75, W, sy + sh + 75), 200, 200, horizontal=False)
+    d = ImageDraw.Draw(im)
+
+    def fit(path, size, s, width=sw - 80):
+        f = font(path, size)
+        while d.textlength(s, font=f) > width:
+            size -= 2
+            f = font(path, size)
+        return f
+
+    parts = [("Free games. ", WHITE), ("No ads. ", WHITE), ("Open source.", YELLOW)]
+    big = fit(BOLD, 116, "".join(s for s, _ in parts))
+    x = (W - sum(d.textlength(s, font=big) for s, _ in parts)) // 2
+    for s, c in parts:
+        text(d, (x, sy + round(50 * k)), s, big, fill=c)
+        x += d.textlength(s, font=big)
+    line = "Svenska Rallyt · Timmy · Albertsmaheert · TripScouts"
+    f = fit(MED, 62, line)
+    text(d, ((W - d.textlength(line, font=f)) // 2, sy + round(175 * k)), line, f)
+    f = font(MED, 45)
+    line = "w3nl.github.io/games"
+    text(d, ((W - d.textlength(line, font=f)) // 2, sy + round(255 * k)), line, f, fill=YELLOW)
+    save(im, "youtube-banner.jpg")
+
 patreon_cover()
 banner()
 tiers()
 square()
+youtube_banner()
