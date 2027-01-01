@@ -223,3 +223,15 @@ The benefits are chosen to cost little time:
 
 Nothing in the games themselves changes for sponsors, so none of this touches their code, privacy policies or store texts.
 
+
+## Ideas for later
+
+Not done yet; pick them up when there is time. Keep the game order everywhere: Svenska Rallyt, Timmy, Albertsmaheert, TripScouts, Tiny Chicken.
+
+- [ ] **YouTube playlists**: one playlist per game, in the order above, as sections on the Home tab.
+- [ ] **End screens and cards**: point every video to the games page and to Patreon.
+- [ ] **Support links on the games page and in the games**: a small "Support" link in the footer of `index.html` and on the pause or end screen of each game.
+- [ ] **Regular updates**: with every new release, a short free Patreon post and a YouTube Short, so both channels stay active.
+- [ ] **Social preview per repo**: a preview image per game repo (*Settings → Social preview*), so shared GitHub links look good.
+- [ ] **GitHub topics**: add topics such as `browser-game`, `family-game` and `threejs` to the game repos so they are easier to find.
+- [ ] **Old rally video**: set https://www.youtube.com/watch?v=x9NNJMtpyig (an outdated version of the rally game) to unlisted or private.
